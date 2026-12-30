@@ -2,6 +2,8 @@
 
 **A campus-first food, essentials, pooling and rewards experience for students.**
 
+**Live demo:** https://pocketloop.onrender.com/ (click "Continue as demo")
+
 PocketLoop brings campus food discovery, group ordering, quick essentials, Dineout and a student wallet into one application. It is designed around the Saveetha Engineering College – Thandalam campus experience, with shared gate-drop orders and a connected campus shop workflow.
 
 > This repository contains the standalone PocketLoop web application. It is a working prototype/demo: orders and activity are recorded in the application database, but a real payment gateway and production delivery-partner integration are not included.
